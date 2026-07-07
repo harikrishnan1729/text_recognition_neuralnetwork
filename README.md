@@ -1,0 +1,3 @@
+neural network made from scratch using numpy...
+which facilitates 28x28 monochrome digit recognition.
+trained from MNIST dataset 
